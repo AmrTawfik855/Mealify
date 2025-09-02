@@ -1,0 +1,164 @@
+/* media query */
+
+/* xsm */
+@media screen and (max-width:576px) {
+    .xsm-w-95{
+        width: 95%;
+    }
+
+    .xsm-w-75{
+        width: 75%;
+    }
+
+    .xsm-w-50{
+        width: 50%;
+    }
+
+    .xsm-w-33{
+        width: 33.333%;
+    }
+
+    .xsm-w-25{
+        width: 25%;
+    }
+
+    .xsm-w-20{
+        width: 20%;
+    }
+}
+
+/* sm */
+@media screen and (min-width:576px) {
+    .sm-w-95{
+        width: 95%;
+    }
+
+    .sm-w-75{
+        width: 75%;
+    }
+
+    .sm-w-50{
+        width: 50%;
+    }
+
+    .sm-w-33{
+        width: 33.333%;
+    }
+
+    .sm-w-25{
+        width: 25%;
+    }
+    
+    .sm-w-20{
+        width: 20%;
+    }
+}
+
+/* md */
+@media screen and (min-width:768px) {
+    .md-w-95{
+        width: 95%;
+    }
+
+    .md-w-75{
+        width: 75%;
+    }
+
+    .md-w-50{
+        width: 50%;
+    }
+
+    .md-w-33{
+        width: 33.333%;
+    }
+
+    .md-w-25{
+        width: 25%;
+    }
+    
+    .md-w-20{
+        width: 20%;
+    }
+}
+
+/* lg */
+@media screen and (min-width:992px) {
+    .lg-w-95{
+        width: 95%;
+    }
+
+    .lg-w-75{
+        width: 75%;
+    }
+
+    .lg-w-50{
+        width: 50%;
+    }
+
+    .lg-w-33{
+        width: 33.333%;
+    }
+
+    .lg-w-25{
+        width: 25%;
+    }
+    
+    .lg-w-20{
+        width: 20%;
+    }
+}
+
+/* xlg */
+@media screen and (min-width:1200px) {
+    .xlg-w-95{
+        width: 95%;
+    }
+
+    .xlg-w-75{
+        width: 75%;
+    }
+
+    .xlg-w-50{
+        width: 50%;
+    }
+
+    .xlg-w-33{
+        width: 33.333%;
+    }
+
+    .xlg-w-25{
+        width: 25%;
+    }
+    
+    .xlg-w-20{
+        width: 20%;
+    }
+}
+
+/* xxlg */
+@media screen and (min-width:1400px) {
+    .xxlg-w-95{
+        width: 95%;
+    }
+
+    .xxlg-w-75{
+        width: 75%;
+    }
+
+    .xxlg-w-50{
+        width: 50%;
+    }
+
+    .xxlg-w-33{
+        width: 33.333%;
+    }
+
+    .xxlg-w-25{
+        width: 25%;
+    }
+    
+    .xxlg-w-20{
+        width: 20%;
+    }
+}
+/* media query */
